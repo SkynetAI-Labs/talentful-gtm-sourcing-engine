@@ -312,7 +312,7 @@ S.append(("Who Talentful is", p("Talentful was founded in London in 2015 to chan
  + flow(["2015 · Founded in London", "Embedded talent model", "Offices in London, Berlin, New York", "350+ talent experts", "AI-enabled delivery"])
  + table(["Item", "Detail"], [
     ["Model", "Embedded recruitment process outsourcing (RPO): recruiters and sourcers work in-house, one client at a time"],
-    ["Clients", "High-growth technology businesses from scale-ups to global enterprises, including Alphabet, Microsoft and Adobe"],
+    ["Clients", "High-growth technology businesses from scale-ups to global enterprises, including Alphabet, Microsoft, Adobe, Pinterest, Atlassian, Expedia, Instacart and Miro"],
     ["Services", "Embedded recruiters and sourcers, talent advisory, reporting and AI-supported matching"],
     ["Headquarters", "Great Portland Street, London"],
     ["Leadership view", "CEO Chris Abbass has said that what matters now is not how many people companies hire, but who, and into which roles"],
@@ -353,19 +353,19 @@ S.append(("Talent map: target companies and markets", p("Where proven sellers, S
  + table(["Tier", "Target companies", "Titles to source", "Approach and watch-outs"], [
     ["1. Enterprise software and cloud", "Salesforce, AWS, Oracle, SAP, ServiceNow, Workday, Cisco, IBM", "Enterprise AEs, Solutions Engineers, Account Managers", "Strong process and big-deal experience. Lead with scope, pace and impact"],
     ["2. High-growth data, AI and security", "Datadog, Snowflake, Databricks, MongoDB, Elastic, CrowdStrike, Palo Alto Networks, Okta, Cloudflare, Zscaler", "Enterprise AEs, Solutions Engineers, CSMs", "The most in-demand profiles. Expect counter-offers; move quickly"],
-    ["3. SaaS scale-ups", "HubSpot, Atlassian, Deel, Rippling, Personio, Miro, Pleo, Intercom", "Mid-Market AEs, SDR and BDR Leads, CSMs, RevOps", "Builders who like pace. Strong fit for fast-growing teams"],
+    ["3. SaaS scale-ups", "HubSpot, Deel, Rippling, Personio, Pleo, Intercom", "Mid-Market AEs, SDR and BDR Leads, CSMs, RevOps", "Builders who like pace. Strong fit for fast-growing teams"],
     ["4. AI-native companies", "ElevenLabs, Synthesia, Cohere, Mistral AI, Harvey", "Founding AEs, Solutions Engineers, GTM Leads", "Hands-on AI selling. Check appetite for structure and scale"],
     ["5. UK fintech and platforms", "Revolut, Monzo, Wise, Checkout.com, Stripe", "Partnerships and Enterprise Sales, Account Managers, RevOps", "Regulated, complex selling; strong London talent pool"],
     ["6. Step-up talent", "Top performers across tiers 1 to 5", "Senior SDRs, strong Mid-Market AEs, Sales Engineers ready to step up", "Ready for the next level. Higher acceptance and strong first-year performance"],
  ])
- + charts(chart("Target companies mapped by tier", hbar([("Enterprise software and cloud", 8), ("Data, AI and security", 10, True), ("SaaS scale-ups", 8), ("AI-native", 5, True), ("UK fintech and platforms", 5)], label_w=230), "Target map in this plan; validated with live market data before any approach"), cols=1)
+ + charts(chart("Target companies mapped by tier", hbar([("Enterprise software and cloud", 8), ("Data, AI and security", 10, True), ("SaaS scale-ups", 6), ("AI-native", 5, True), ("UK fintech and platforms", 5)], label_w=230), "Target map in this plan; validated with live market data before any approach"), cols=1)
  + table(["Market", "Hubs", "Why it matters"], [
     ["UK &amp; Ireland · phase 1", "London, Dublin, Manchester, Edinburgh", "London alone advertised over 33,000 tech roles in Q2 2026; Dublin hosts many EMEA sales headquarters"],
     ["Western Europe · phase 2", "Amsterdam, Berlin, Paris", "Language-specific sellers for DACH, Benelux and France; Talentful has an office in Berlin"],
     ["Southern Europe and Nordics · as needed", "Madrid, Barcelona, Stockholm", "Growing EMEA sales hubs for scale-ups"],
  ])
  + cards([
-    ("Off-limits first", "Talentful's own clients, such as Alphabet, Microsoft and Adobe, are never targeted, and every firm is checked against the client's non-solicit agreements before any approach."),
+    ("Off-limits first", "Talentful's own clients, such as Alphabet, Microsoft, Adobe, Pinterest, Atlassian, Expedia, Instacart and Miro, are never targeted, and every firm is checked against the client's non-solicit agreements before any approach."),
     ("Diverse slates", "Target lists deliberately cover a wide range of backgrounds, so shortlists reflect the full talent pool."),
     ("Language and market", "German, French and Dutch-speaking sellers mapped separately for EMEA territories."),
  ])))
